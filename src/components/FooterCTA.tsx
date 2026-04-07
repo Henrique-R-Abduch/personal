@@ -72,13 +72,13 @@ const FooterCTA = () => {
             <span className="text-xs font-medium uppercase tracking-[0.22em] text-gray-500">
               Contato
             </span>
-            <a href="https://www.instagram.com/brunobertotreinador" target="_blank" rel="noreferrer" className="text-xs text-gray-400 transition-colors hover:text-white">
+            <a href="https://www.instagram.com/matpersonal/" target="_blank" rel="noreferrer" className="text-xs text-gray-400 transition-colors hover:text-white">
               Instagram
             </a>
-            <a href="https://wa.me/5519989453232" target="_blank" rel="noreferrer" className="text-xs text-gray-400 transition-colors hover:text-white">
+            <a href="https://wa.me/5571876863222" target="_blank" rel="noreferrer" className="text-xs text-gray-400 transition-colors hover:text-white">
               WhatsApp
             </a>
-            <a href="https://www.youtube.com/@brunobertotreinador" target="_blank" rel="noreferrer" className="text-xs text-gray-400 transition-colors hover:text-white">
+            <a href="https://www.instagram.com/matpersonal/" target="_blank" rel="noreferrer" className="text-xs text-gray-400 transition-colors hover:text-white">
               YouTube
             </a>
           </div>
@@ -88,7 +88,7 @@ const FooterCTA = () => {
               Método
             </span>
             <p className="text-xs text-gray-400">
-              Diagnóstico
+              Avaliação
               <br />
               Treino
               <br />
@@ -100,8 +100,8 @@ const FooterCTA = () => {
             <span className="text-xs font-medium uppercase tracking-[0.22em] text-gray-500">
               Contato
             </span>
-            <a href="https://wa.me/5519989453232" target="_blank" rel="noreferrer" className="text-xs text-gray-400 transition-colors hover:text-white">
-              +55 19 98945-3232
+            <a href="https://wa.me/5571876863222" target="_blank" rel="noreferrer" className="text-xs text-gray-400 transition-colors hover:text-white">
+              +55 71 8768-6322
             </a>
             <p className="text-xs text-gray-500">
               São Paulo, SP
@@ -113,7 +113,7 @@ const FooterCTA = () => {
               © 2026
             </span>
             <div className="text-[10px] uppercase tracking-[0.22em] text-gray-600 md:text-xs">
-              Bruno Roberto
+              Matheus Personal
             </div>
           </div>
         </div>

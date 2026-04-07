@@ -7,39 +7,39 @@ gsap.registerPlugin(ScrollTrigger);
 const slides = [
   {
     eyebrow: "FASE 01",
-    title: "DIAGNÓSTICO",
+    title: "AVALIAÇÃO",
     description:
-      "Entendo seu ponto de partida, histórico de treino, nutrição e objetivos. Sem diagnóstico certo, não há plano efetivo.",
+      "Entendo seu objetivo, rotina e ponto de partida. Com 30-45 min, cada segundo conta. Por isso começamos mapeando tudo.",
     image:
       "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1600&auto=format&fit=crop",
     bg: "#050505",
-    cardLabel: "COM BRUNO",
+    cardLabel: "COM MATHEUS",
     cardText:
-      "Avaliação completa do seu corpo, rotina e potencial para construir consultoria personalizada.",
+      "Avaliação precisa e plano personalizado para você emagrecer, ganhar força e ficar sarado.",
   },
   {
     eyebrow: "FASE 02",
     title: "TREINO",
     description:
-      "Método científico com periodização. Cada série tem propósito. Progressão inteligente leva a ganho de massa muscular sustentável.",
+      "Trabalho 100% focado. Sem desperdício de tempo. Presencial em Salvador ou online com acompanhamento ao vivo, sempre.",
     image:
       "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop",
     bg: "#0A0A0A",
-    cardLabel: "PROTOCOLO BR",
+    cardLabel: "PROTOCOLO MT",
     cardText:
-      "Treino estruturado, acompanhamento semanal e ajustes constantes. Sistema que funciona porque é feito para você.",
+      "Treino rápido, objetivo e eficiente. 30 a 45 minutos que transformam. Você sente o resultado.",
   },
   {
     eyebrow: "FASE 03",
     title: "RESULTADO",
     description:
-      "Com consistência e orientação, o progresso é certo. Músculo ganho, força aumentada, confiança em alta. Isso é resultado real.",
+      "Com consistência, o corpo muda. Você emagrece, ganha músculo, fica mais forte. É resultado que se vê no espelho.",
     image:
       "https://images.unsplash.com/photo-1516433031322-5b8a30b5d2d0?q=80&w=1600&auto=format&fit=crop",
     bg: "#050505",
-    cardLabel: "SEU GANHO",
+    cardLabel: "SEU CORPO",
     cardText:
-      "Massa muscular conquistada, força explosiva, imagem que você sempre quis. De verdade.",
+      "Magro, sarado, forte e confiante. Resultado de verdade em tempo recorde.",
   },
 ];
 

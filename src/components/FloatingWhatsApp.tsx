@@ -25,8 +25,8 @@ type FloatingWhatsAppProps = {
 };
 
 const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({
-  phone = "5519989453232",
-  message = "Olá, gostaria de saber mais sobre a consultoria de musculação.",
+  phone = "5571876863222",
+  message = "Ol\u00e1, gostaria de marcar um treino com voc\u00ea.",
 }) => {
   const href = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 

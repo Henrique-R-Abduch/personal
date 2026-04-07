@@ -28,7 +28,7 @@ const Navbar = () => {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 lg:px-10">
         <a href="#" className="font-display text-sm font-semibold tracking-[0.2em] text-foreground uppercase">
-          BRUNO <span className="text-muted-foreground">//</span> ROBERTO
+          MATHEUS <span className="text-muted-foreground">//</span> PERSONAL
         </a>
 
         <div className="hidden items-center gap-8 md:flex">

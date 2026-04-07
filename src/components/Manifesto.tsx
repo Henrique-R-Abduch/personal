@@ -21,7 +21,7 @@ const Manifesto = () => {
           className="mt-12"
         >
           <p className="font-display text-2xl leading-relaxed tracking-tight text-muted-foreground md:text-3xl lg:text-4xl">
-            Há 15 anos ajudando pessoas a ganhar <span className="text-foreground">músculo real</span> e cumprir objetivos. Meu trabalho é ajudar você a se tornar sua melhor versão — com consultoria <span className="text-foreground">séria, comprovada e acessível</span>.
+            Aqui <span className="text-foreground">treino é resultado</span>. 30 a 45 minutos de trabalho <span className="text-foreground">focado e eficiente</span>. Presencial em Salvador ou 100% online. Vamos emagrecer, ganhar força e transformar seu corpo de verdade.
           </p>
         </motion.div>
       </div>

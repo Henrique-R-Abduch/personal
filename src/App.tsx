@@ -23,8 +23,8 @@ export default function App() {
           </Routes>
 
           <FloatingWhatsApp
-            phone="5519989453232"
-            message="Olá Bruno! Gostaria de saber mais sobre sua consultoria de musculação."
+            phone="5571876863222"
+            message="Ol\u00e1 Matheus! Gostaria de treinar com voc\u00ea."
           />
         </BrowserRouter>
       </TooltipProvider>

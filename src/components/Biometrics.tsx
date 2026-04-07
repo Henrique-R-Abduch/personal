@@ -1,15 +1,15 @@
 import { motion } from "framer-motion";
 
 const stats = [
-  { label: "Anos de Experiência", value: "15+" },
-  { label: "Vidas Transformadas", value: "2000+" },
-  { label: "Taxa de Resultado", value: "100%" },
+  { label: "Seguidores Ativos", value: "5000+" },
+  { label: "Clientes Satisfeitos", value: "1000+" },
+  { label: "Tempo de Treino", value: "30-45 Min" },
 ];
 
 const mesocycles = [
-  { id: "01", name: "Diagnosis", distance: "Semana 0" },
-  { id: "02", name: "Acumulação", distance: "Semanas 1-4" },
-  { id: "03", name: "Intensificação", distance: "Semanas 5-8" },
+  { id: "01", name: "Avaliação", distance: "Semana 0" },
+  { id: "02", name: "Iniciação", distance: "Semanas 1-4" },
+  { id: "03", name: "Progressão", distance: "Semanas 5-8" },
   { id: "04", name: "Resultado", distance: "Semanas 9-12" },
 ];
 
@@ -28,10 +28,10 @@ const Biometrics = () => {
           <div>
             <div className="mb-3 flex items-center gap-3">
               <div className="h-2 w-2 rounded-full bg-green-400 animate-pulse" />
-              <span className="font-mono-label text-muted-foreground/60">Consultoria Online</span>
+              <span className="font-mono-label text-muted-foreground/60">Personal Trainer Salvador</span>
             </div>
             <h2 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
-              MÉTODO BRUNO ROBERTO
+              TREINO RÁPIDO E EFICIENTE
             </h2>
           </div>
           <div className="flex items-center gap-6">

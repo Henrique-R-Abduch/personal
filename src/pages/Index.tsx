@@ -50,15 +50,15 @@ const Index = () => {
                     </div>
 
                     <h3 className="font-['Space_Grotesk',sans-serif] text-xl font-medium tracking-tight text-white">
-                      Bruno Roberto
+                      Matheus
                     </h3>
 
                     <div className="mt-4 space-y-3">
                       <p className="text-sm leading-relaxed text-gray-400">
-                        Personal Trainer e Consultor Online especializado em musculação. 15 anos transformando vidas e gerando resultados reais.
+                        Personal Trainer em Salvador BA. Especializado em emagrecimento, ganho de força e transformação corporal.
                       </p>
                       <p className="text-sm leading-relaxed text-gray-400">
-                        2000+ vidas transformadas | Consultoria 100% online | Método comprovado em ganho de massa muscular.
+                        1000+ clientes satisfeitos | Treinos de 30-45 min | Presencial ou Online com resultados comprovados.
                       </p>
                     </div>
                   </div>
@@ -68,7 +68,7 @@ const Index = () => {
 
             <div className="lg:col-span-8 lg:col-start-5">
               <ScrollScrubText
-                text="15 anos ajudando pessoas a ganhar músculo real e alcançar seus melhores resultados."
+                text="Aqui treino é resultado. 30 a 45 minutos de trabalho focado que transforma seu corpo de verdade."
                 className="font-['Space_Grotesk',sans-serif] max-w-7xl text-5xl font-medium leading-[0.98] tracking-[-0.04em] md:text-7xl lg:text-[5.8rem] xl:text-[6.6rem]"
               />
             </div>

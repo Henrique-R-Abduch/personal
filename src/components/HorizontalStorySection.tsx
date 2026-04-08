@@ -7,39 +7,39 @@ gsap.registerPlugin(ScrollTrigger);
 const slides = [
   {
     eyebrow: "FASE 01",
-    title: "AVALIAÇÃO",
+    title: "DIAGNÓSTICO",
     description:
-      "Entendo seu objetivo, rotina e ponto de partida. Com 30-45 min, cada segundo conta. Por isso começamos mapeando tudo.",
+      "Análise completa: composição corporal, força atual, histórico anabólico, nutrição e treino. Foto de referência e medidas. Aqui definimos seu protocolo exato.",
     image:
       "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1600&auto=format&fit=crop",
     bg: "#050505",
-    cardLabel: "COM MATHEUS",
+    cardLabel: "COM PAULO",
     cardText:
-      "Avaliação precisa e plano personalizado para você emagrecer, ganhar força e ficar sarado.",
+      "Avaliação completa baseada em biomecânica e histórico. Protocolo personalizado para ganho de massa.",
   },
   {
     eyebrow: "FASE 02",
-    title: "TREINO",
+    title: "PROTOCOLO",
     description:
-      "Trabalho 100% focado. Sem desperdício de tempo. Presencial em Salvador ou online com acompanhamento ao vivo, sempre.",
+      "Treino periodizado para hipertrofia. Nutrição ajustada conforme ciclo, suplementação estratégica e monitoramento no grupo VIP. Acompanhamento semanal.",
     image:
       "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop",
     bg: "#0A0A0A",
-    cardLabel: "PROTOCOLO MT",
+    cardLabel: "MÉTODO PAULO",
     cardText:
-      "Treino rápido, objetivo e eficiente. 30 a 45 minutos que transformam. Você sente o resultado.",
+      "Treino estruturado, nutrição personalizada e suporte direto. Seu crescimento muscular é a meta.",
   },
   {
     eyebrow: "FASE 03",
-    title: "RESULTADO",
+    title: "TRANSFORMAÇÃO",
     description:
-      "Com consistência, o corpo muda. Você emagrece, ganha músculo, fica mais forte. É resultado que se vê no espelho.",
+      "Ganho muscular real e visível. Corpo denso, força aumentada, energia renovada. Músculos definidos que fazem diferença. Seu melhor shape alcançado.",
     image:
       "https://images.unsplash.com/photo-1516433031322-5b8a30b5d2d0?q=80&w=1600&auto=format&fit=crop",
     bg: "#050505",
-    cardLabel: "SEU CORPO",
+    cardLabel: "SEU RESULTADO",
     cardText:
-      "Magro, sarado, forte e confiante. Resultado de verdade em tempo recorde.",
+      "Massa muscular ganha, força elevada, confiança renovada. Transformação comprovada.",
   },
 ];
 

@@ -92,7 +92,7 @@ const Hero = () => {
             data-hero-title-left
             className="font-['Space_Grotesk',sans-serif] text-[18vw] leading-[0.82] tracking-[-0.07em] text-white md:text-[15vw]"
           >
-            TREINO
+            HIPERTROFIA
           </h1>
         </div>
 
@@ -101,7 +101,7 @@ const Hero = () => {
             data-hero-title-right
             className="font-['Space_Grotesk',sans-serif] text-[18vw] font-light italic leading-[0.82] tracking-[-0.07em] text-white md:text-[15vw]"
           >
-            RÁPIDO
+            REAL
           </h1>
         </div>
       </div>
@@ -111,7 +111,7 @@ const Hero = () => {
           data-hero-fade
           className="flex items-center gap-2 text-xs font-medium uppercase tracking-[0.18em] text-white"
         >
-          Personal Trainer
+          Consultoria Esportiva
           <span className="h-px w-6 bg-[#E63946]" />
         </span>
 
@@ -119,17 +119,17 @@ const Hero = () => {
           data-hero-fade
           className="text-xs font-medium uppercase tracking-[0.18em] text-gray-300"
         >
-          30 a 45 Min / Presencial ou Online
+          Músculo / Ciclos / Nutrição
         </span>
       </div>
 
       <div className="absolute inset-0 z-20 flex items-center justify-center pointer-events-none">
         <a
-  href="https://wa.me/5571876863222?text=Ola%20Matheus%21%20Gostaria%20de%20treinar%20com%20voc%C3%AA."
+  href="https://wa.me/5515998211604?text=Ola%20Paulo%21%20Gostaria%20de%20saber%20mais%20sobre%20sua%20consultoria%20de%20hipertrofia%20e%20nutricao."
   target="_blank"
   rel="noreferrer"
   data-hero-fade
-  aria-label="Treinar Agora"
+  aria-label="Comece Agora"
   className="group pointer-events-auto relative flex h-32 w-32 items-center justify-center rounded-full border border-white/10 bg-black/30 p-2 backdrop-blur-md transition-all duration-500 hover:scale-[1.04] hover:border-white/20 active:scale-[0.98] md:h-40 md:w-40"
 >
           <div className="absolute inset-0 rounded-full border border-white/5" />
@@ -139,11 +139,11 @@ const Hero = () => {
 
           <div className="relative z-10 flex flex-col items-center justify-center text-center">
             <span className="text-[8px] font-medium uppercase tracking-[0.26em] text-white/70 transition-colors duration-300 group-hover:text-[#E63946]">
-              Treinar
+              Comece Agora
             </span>
 
             <span className="mt-1 font-['Space_Grotesk',sans-serif] text-xs uppercase tracking-[0.18em] text-white transition-colors duration-300 group-hover:text-white">
-              Agora
+              Seu Treino
             </span>
           </div>
 

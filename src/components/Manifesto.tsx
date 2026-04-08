@@ -21,7 +21,7 @@ const Manifesto = () => {
           className="mt-12"
         >
           <p className="font-display text-2xl leading-relaxed tracking-tight text-muted-foreground md:text-3xl lg:text-4xl">
-            Aqui <span className="text-foreground">treino é resultado</span>. 30 a 45 minutos de trabalho <span className="text-foreground">focado e eficiente</span>. Presencial em Salvador ou 100% online. Vamos emagrecer, ganhar força e transformar seu corpo de verdade.
+            Consultoria esportiva completa. <span className="text-foreground">Treino, nutrição, ciclos e protocolos</span> para ganho de massa muscular real. Acesso ao grupo VIP no WhatsApp e <span className="text-foreground">atendimento contínuo online</span>.
           </p>
         </motion.div>
       </div>

@@ -1,16 +1,16 @@
 import { motion } from "framer-motion";
 
 const stats = [
-  { label: "Seguidores Ativos", value: "5000+" },
-  { label: "Clientes Satisfeitos", value: "1000+" },
-  { label: "Tempo de Treino", value: "30-45 Min" },
+  { label: "Ganho Muscular", value: "2-5kg/mês" },
+  { label: "Personal Paulão", value: "Especialista" },
+  { label: "Acompanhamento", value: "24/7" },
 ];
 
 const mesocycles = [
-  { id: "01", name: "Avaliação", distance: "Semana 0" },
-  { id: "02", name: "Iniciação", distance: "Semanas 1-4" },
-  { id: "03", name: "Progressão", distance: "Semanas 5-8" },
-  { id: "04", name: "Resultado", distance: "Semanas 9-12" },
+  { id: "01", name: "Avaliação Completa", distance: "Semana 0" },
+  { id: "02", name: "Hipertrofia Fase 1", distance: "Semanas 1-4" },
+  { id: "03", name: "Hipertrofia Fase 2", distance: "Semanas 5-8" },
+  { id: "04", name: "Resultados Visíveis", distance: "Semanas 9-12" },
 ];
 
 const Biometrics = () => {
@@ -28,10 +28,10 @@ const Biometrics = () => {
           <div>
             <div className="mb-3 flex items-center gap-3">
               <div className="h-2 w-2 rounded-full bg-green-400 animate-pulse" />
-              <span className="font-mono-label text-muted-foreground/60">Personal Trainer Salvador</span>
+              <span className="font-mono-label text-muted-foreground/60">Emagrecimento Efetivo</span>
             </div>
             <h2 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
-              TREINO RÁPIDO E EFICIENTE
+              MÉTODO PAULO IDIAGO
             </h2>
           </div>
           <div className="flex items-center gap-6">

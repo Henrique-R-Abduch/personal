@@ -50,15 +50,15 @@ const Index = () => {
                     </div>
 
                     <h3 className="font-['Space_Grotesk',sans-serif] text-xl font-medium tracking-tight text-white">
-                      Matheus
+                      Paulo Idiago
                     </h3>
 
                     <div className="mt-4 space-y-3">
                       <p className="text-sm leading-relaxed text-gray-400">
-                        Personal Trainer em Salvador BA. Especializado em emagrecimento, ganho de força e transformação corporal.
+                        Consultor Online especializado em Hipertrofia e Ciclos Anab\u00f3licos. Treino periodizado, nutrição personalizada e suporte contínuo.
                       </p>
                       <p className="text-sm leading-relaxed text-gray-400">
-                        1000+ clientes satisfeitos | Treinos de 30-45 min | Presencial ou Online com resultados comprovados.
+                        2-5kg de m\u00fasculo por mês | Protocolo baseado em biomecânica | Grupo VIP com acompanhamento 24/7.
                       </p>
                     </div>
                   </div>
@@ -68,7 +68,7 @@ const Index = () => {
 
             <div className="lg:col-span-8 lg:col-start-5">
               <ScrollScrubText
-                text="Aqui treino é resultado. 30 a 45 minutos de trabalho focado que transforma seu corpo de verdade."
+                text="Hipertrofia real. M\u00dasculos ganhados a cada ciclo. Seu melhor shape com protocolo que funciona."
                 className="font-['Space_Grotesk',sans-serif] max-w-7xl text-5xl font-medium leading-[0.98] tracking-[-0.04em] md:text-7xl lg:text-[5.8rem] xl:text-[6.6rem]"
               />
             </div>

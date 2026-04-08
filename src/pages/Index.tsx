@@ -55,10 +55,10 @@ const Index = () => {
 
                     <div className="mt-4 space-y-3">
                       <p className="text-sm leading-relaxed text-gray-400">
-                        Consultor Online especializado em Hipertrofia e Ciclos Anab\u00f3licos. Treino periodizado, nutrição personalizada e suporte contínuo.
+                        Consultor Online especializado em Hipertrofia e Ciclos Anabólicos. Treino periodizado, nutrição personalizada e suporte contínuo.
                       </p>
                       <p className="text-sm leading-relaxed text-gray-400">
-                        2-5kg de m\u00fasculo por mês | Protocolo baseado em biomecânica | Grupo VIP com acompanhamento 24/7.
+                        2-5kg de músculo por mês | Protocolo baseado em biomecânica | Grupo VIP com acompanhamento 24/7.
                       </p>
                     </div>
                   </div>
@@ -68,7 +68,7 @@ const Index = () => {
 
             <div className="lg:col-span-8 lg:col-start-5">
               <ScrollScrubText
-                text="Hipertrofia real. M\u00dasculos ganhados a cada ciclo. Seu melhor shape com protocolo que funciona."
+                text="Hipertrofia real. Músculos ganhados a cada ciclo. Seu melhor shape com protocolo que funciona."
                 className="font-['Space_Grotesk',sans-serif] max-w-7xl text-5xl font-medium leading-[0.98] tracking-[-0.04em] md:text-7xl lg:text-[5.8rem] xl:text-[6.6rem]"
               />
             </div>
